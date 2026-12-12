@@ -80,6 +80,7 @@ h2{color:#ffcf49;margin:0 0 16px;letter-spacing:.1em;font-size:26px;text-shadow:
 }
 @media(orientation:landscape) and (pointer:coarse),(orientation:landscape) and (max-width:720px){
  #touch{position:fixed;inset:0;pointer-events:none;justify-content:space-between;align-items:end;margin:0;padding:0 1vw 4dvh}
+ .duo #touch{flex-direction:row;align-items:end}
  .pad{pointer-events:auto;max-width:none;display:contents}
  .pad button,.directions{pointer-events:auto}
  .duo .pad{display:flex;flex-direction:column-reverse!important;gap:5dvh;width:auto}
